@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📦 StockFlow
+#  StockFlow
 
 ### Sistema de Gestão e Controle de Estoque
 
@@ -17,7 +17,7 @@ Controle de produtos, entradas, saídas e histórico de movimentações em uma �
 
 ---
 
-## 📋 Sobre o projeto
+##  Sobre o projeto
 
 O **StockFlow** é uma aplicação web desenvolvida para facilitar o gerenciamento de estoque. O sistema permite cadastrar produtos, acompanhar quantidades disponíveis e registrar entradas e saídas, mantendo um histórico das movimentações realizadas.
 
@@ -25,7 +25,7 @@ O projeto foi desenvolvido como atividade acadêmica, utilizando **Node.js**, **
 
 > **Escopo:** o StockFlow é voltado ao controle de estoque. Não possui módulo de vendas.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Dashboard:** visualização do total de produtos, entradas e saídas do mês, itens com estoque baixo e movimentações recentes.
 - **Produtos:** cadastro, consulta, edição e exclusão de produtos.
@@ -36,7 +36,7 @@ O projeto foi desenvolvido como atividade acadêmica, utilizando **Node.js**, **
 - **Integridade dos dados:** atualização do estoque e registro da movimentação executados em uma transação no banco de dados.
 - **Proteção de registros:** produtos vinculados a movimentações não podem ser excluídos.
 
-## 🖥️ Telas do sistema
+##  Telas do sistema
 
 | Tela | Descrição |
 |---|---|
@@ -45,7 +45,7 @@ O projeto foi desenvolvido como atividade acadêmica, utilizando **Node.js**, **
 | Movimentações | Registro de entradas e saídas |
 | Histórico | Consulta e filtragem das movimentações registradas |
 
-## 🧰 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 | Tecnologia | Utilização |
 |---|---|
@@ -59,7 +59,7 @@ O projeto foi desenvolvido como atividade acadêmica, utilizando **Node.js**, **
 | [Font Awesome](https://fontawesome.com/) | Ícones da interface |
 | [Render](https://render.com/) | Hospedagem da aplicação |
 
-## 🗂️ Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 SRV-N-26/
@@ -96,49 +96,7 @@ SRV-N-26/
 - `src/routes/`: reúne os endpoints de produtos, movimentações e dashboard.
 - `src/database/conexao.js`: abre a conexão SQLite e cria as tabelas e índices necessários.
 
-## ⚙️ Como executar localmente
-
-### Pré-requisitos
-
-- [Node.js 22 ou superior](https://nodejs.org/) — necessário para a versão utilizada do `better-sqlite3`.
-- npm, instalado junto com o Node.js.
-- Git (opcional, para clonar o repositório).
-
-### 1. Clonar o repositório
-
-```bash
-git clone https://github.com/Gabessx/SRV-N-26.git
-```
-
-### 2. Entrar na pasta do projeto
-
-```bash
-cd SRV-N-26
-```
-
-### 3. Instalar as dependências
-
-```bash
-npm install
-```
-
-### 4. Iniciar o servidor
-
-```bash
-npm start
-```
-
-O servidor será iniciado na porta definida pelo ambiente ou, localmente, na porta `3000`.
-
-Acesse no navegador:
-
-```text
-http://localhost:3000
-```
-
-O banco SQLite é criado automaticamente na primeira inicialização, caso ainda não exista.
-
-## 🔌 API — Endpoints
+##  API — Endpoints
 
 A API utiliza JSON para receber e responder dados. As rotas abaixo são disponibilizadas pelo servidor Express.
 
@@ -199,7 +157,7 @@ A resposta inclui total de produtos, unidades que entraram e saíram no mês, qu
 |---|---|---|
 | `GET` | `/api/status` | Verifica o funcionamento do servidor e informa o estado da conexão com o banco |
 
-## 🗄️ Banco de dados
+##  Banco de dados
 
 O projeto utiliza SQLite com duas tabelas principais:
 
@@ -227,7 +185,7 @@ A relação entre as tabelas é de **um produto para várias movimentações**. 
 
 O banco e as tabelas são inicializados pelo arquivo `src/database/conexao.js`.
 
-## ☁️ Publicação
+##  Publicação
 
 A aplicação está configurada para hospedagem no **Render**, conectada ao repositório GitHub.
 
@@ -239,7 +197,7 @@ O Render fornece a variável de ambiente `PORT`; o servidor utiliza essa variáv
 
 > **Persistência no Render:** o SQLite grava os dados em um arquivo local (`src/database/stockflow.db`). Em ambientes de hospedagem cujo sistema de arquivos é efêmero, os dados podem ser perdidos após reinicializações ou novos deploys. Para manter os dados em produção, configure um disco persistente no serviço e ajuste o caminho do banco para esse disco.
 
-## 🧩 Desafios e aprendizados
+##  Desafios e aprendizados
 
 Durante o desenvolvimento e a publicação, alguns pontos exigiram atenção:
 
@@ -251,7 +209,7 @@ Durante o desenvolvimento e a publicação, alguns pontos exigiram atenção:
 
 Esses pontos contribuíram para o aprendizado sobre desenvolvimento de APIs, persistência de dados, validação, integração entre camadas e publicação de aplicações web.
 
-## 👥 Colaboradores
+##  Colaboradores
 
 Projeto desenvolvido em colaboração por:
 
@@ -260,7 +218,7 @@ Projeto desenvolvido em colaboração por:
 | **Lauro Pimentel (LVP)** | [@Lauro-Pimentel](https://github.com/Lauro-Pimentel) |
 | **Gabriel (Gabessx)** | [@Gabessx](https://github.com/Gabessx) |
 
-## ©️ Direitos autorais
+##  Direitos autorais
 
 © 2026 — **Lauro Pimentel (LVP) e Gabriel (Gabessx). Todos os direitos reservados.**
 
