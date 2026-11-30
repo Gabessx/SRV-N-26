@@ -1,0 +1,1178 @@
+/* © 2026 | Todos os direitos reservados — LVP (@Lauro-Pimentel) e Gabessx (@Gabessx). */
+
+/* ========================================
+   CONFIGURAÇÃO GLOBAL
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* PALETA VERDE */
+    --verde-principal: #28683F;
+    --verde-secundario: #5F946D;
+    --verde-claro: #A8C9AD;
+    --verde-suave: #EAF2EB;
+
+    /* CORES GERAIS */
+    --fundo: #F5F7F5;
+    --branco: #FFFFFF;
+
+    --texto-principal: #26352A;
+    --texto-secundario: #68756B;
+
+    --borda: #DCE5DD;
+    --sombra: 0 4px 15px rgba(40, 104, 63, 0.06);
+
+    /* CORES DE STATUS */
+    --sucesso: #438653;
+    --alerta: #E5B84B;
+    --erro: #D95C5C;
+
+    /* VARIÁVEIS DE COMPATIBILIDADE */
+    --azul_escuro: #214F32;
+    --azul: #28683F;
+    --azul_claro: #EAF2EB;
+
+    --verde: #438653;
+    --verde_claro: #EAF2EB;
+
+    --laranja: #D99A37;
+    --laranja_claro: #FFF2DC;
+
+    --vermelho: #D95C5C;
+    --vermelho_claro: #FBEAEA;
+
+    --texto: #26352A;
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    background-color: var(--fundo);
+    color: var(--texto-principal);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+/* ========================================
+   ESTRUTURA PRINCIPAL
+======================================== */
+
+.app {
+    display: flex;
+
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   BARRA LATERAL
+======================================== */
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+
+    width: 250px;
+    min-height: 100vh;
+    padding: 28px 18px;
+
+    background: linear-gradient(180deg, #248046, #276841);
+    color: var(--branco);
+
+    flex-shrink: 0;
+}
+
+
+/* IDENTIDADE VISUAL DO SISTEMA */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    padding: 0 12px 38px;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: linear-gradient(145deg, #A8C9AD, #5F946D);
+    border-radius: 13px;
+
+    color: var(--branco);
+    font-size: 23px;
+    font-weight: 800;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.brand-name {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.brand-name span {
+    color: #A8C9AD;
+}
+
+
+/* TÍTULO DO MENU */
+
+.nav-label {
+    padding: 0 13px 12px;
+
+    color: #B8D2BC;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+
+/* NAVEGAÇÃO */
+
+.nav {
+    display: grid;
+    gap: 7px;
+}
+
+.nav a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    min-height: 46px;
+    padding: 0 13px;
+
+    border-radius: 11px;
+
+    color: #E0EDE2;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+
+/* EFEITO DE PASSAGEM DO MOUSE */
+
+.nav a:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    color: var(--branco);
+}
+
+
+/* PÁGINA ATUAL SELECIONADA */
+
+.nav a.active {
+    background-color: #5F946D;
+    color: var(--branco);
+
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ÍCONES DA NAVEGAÇÃO */
+
+.nav-icon {
+    width: 19px;
+
+    text-align: center;
+    font-size: 17px;
+}
+
+
+/* RODAPÉ DA BARRA LATERAL */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 18px 13px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+
+    color: #C5D9C8;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   ÁREA PRINCIPAL
+======================================== */
+
+.main {
+    width: calc(100% - 250px);
+    padding: 30px 38px 45px;
+}
+
+
+/* BARRA SUPERIOR */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    margin-bottom: 25px;
+}
+
+
+/* IDENTIFICAÇÃO DO USUÁRIO */
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--texto-principal);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: linear-gradient(145deg, #A8C9AD, #5F946D);
+    border-radius: 50%;
+
+    color: var(--branco);
+    font-weight: 700;
+}
+
+
+/* TÍTULO DAS PÁGINAS */
+
+.page-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 26px;
+}
+
+h1 {
+    margin-bottom: 7px;
+
+    color: var(--texto-principal);
+    font-size: clamp(25px, 3vw, 34px);
+    letter-spacing: -1.2px;
+}
+
+.subtitle {
+    margin: 0;
+
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+
+/* ========================================
+   BOTÕES GERAIS
+======================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 12px 17px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* BOTÃO PRINCIPAL */
+
+.btn-primary {
+    background-color: var(--verde-principal);
+    color: var(--branco);
+
+    box-shadow: 0 7px 16px rgba(40, 104, 63, 0.18);
+}
+
+
+/* BOTÃO DE ENTRADA */
+
+.btn-green {
+    background-color: var(--verde-secundario);
+    color: var(--branco);
+}
+
+
+/* BOTÃO DE SAÍDA */
+
+.btn-orange {
+    background-color: var(--laranja);
+    color: var(--branco);
+}
+
+
+/* BOTÃO SECUNDÁRIO */
+
+.btn-light {
+    background-color: var(--branco);
+    color: var(--texto-principal);
+
+    border: 1px solid var(--borda);
+}
+
+
+/* EFEITO DOS BOTÕES */
+
+.btn:hover {
+    filter: brightness(0.97);
+    transform: translateY(-1px);
+}
+
+
+/* ========================================
+   PAINEL DE INDICADORES DO DASHBOARD
+======================================== */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+/* CARTÕES DE INDICADORES */
+
+.stat {
+    padding: 19px 20px;
+
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+
+    box-shadow: var(--sombra);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+
+/* ÍCONES DOS INDICADORES */
+
+.stat-icon {
+    display: grid;
+    place-items: center;
+
+    width: 37px;
+    height: 37px;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.icon-blue {
+    background-color: var(--azul_claro);
+    color: var(--azul);
+}
+
+.icon-green {
+    background-color: var(--verde_claro);
+    color: var(--verde);
+}
+
+.icon-orange {
+    background-color: var(--laranja_claro);
+    color: var(--laranja);
+}
+
+.icon-red {
+    background-color: var(--vermelho_claro);
+    color: var(--vermelho);
+}
+
+
+/* TEXTOS DOS INDICADORES */
+
+.stat-label {
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.stat-value {
+    margin-top: 6px;
+
+    color: var(--texto-principal);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+
+/* ========================================
+   CARTÕES DE CONTEÚDO
+======================================== */
+
+.panel {
+    padding: 21px;
+
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+
+    box-shadow: var(--sombra);
+}
+
+
+/* CABEÇALHO DOS CARTÕES */
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 17px;
+}
+
+.panel h2 {
+    margin: 0;
+
+    color: var(--texto-principal);
+    font-size: 15px;
+    letter-spacing: -0.2px;
+}
+
+
+/* LINKS DE DESTAQUE */
+
+.link-blue {
+    color: var(--verde-principal);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* ORGANIZAÇÃO INFERIOR DO DASHBOARD */
+
+.dashboard-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(220px, 0.8fr);
+    gap: 18px;
+}
+
+
+/* ========================================
+   TABELAS DE MOVIMENTAÇÕES
+======================================== */
+
+.mini-table,
+.data-table {
+    width: 100%;
+
+    border-collapse: collapse;
+    text-align: left;
+}
+
+
+/* CABEÇALHO DAS TABELAS */
+
+.mini-table th,
+.data-table th {
+    padding: 12px 11px;
+
+    background-color: #F0F5F0;
+    color: #526B57;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.mini-table th:first-child,
+.data-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.mini-table th:last-child,
+.data-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+
+/* CÉLULAS DAS TABELAS */
+
+.mini-table td,
+.data-table td {
+    padding: 13px 11px;
+
+    border-bottom: 1px solid #E8EEE8;
+
+    font-size: 11px;
+}
+
+
+/* REMOÇÃO DA BORDA DA ÚLTIMA LINHA */
+
+.mini-table tr:last-child td,
+.data-table tr:last-child td {
+    border-bottom: 0;
+}
+
+
+/* IDENTIFICAÇÃO DAS MOVIMENTAÇÕES */
+
+.pill {
+    display: inline-block;
+
+    padding: 5px 9px;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+/* MOVIMENTAÇÃO DE ENTRADA */
+
+.pill-entry {
+    background-color: var(--verde-suave);
+    color: var(--verde-principal);
+}
+
+
+/* MOVIMENTAÇÃO DE SAÍDA */
+
+.pill-exit {
+    background-color: var(--vermelho_claro);
+    color: #C53C43;
+}
+
+
+/* QUANTIDADES POSITIVAS E NEGATIVAS */
+
+.amount-positive {
+    color: var(--sucesso);
+    font-weight: 700;
+}
+
+.amount-negative {
+    color: var(--erro);
+    font-weight: 700;
+}
+
+
+/* ========================================
+   CARTÃO INFORMATIVO DO DASHBOARD
+======================================== */
+
+.stock-note {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 225px;
+
+    background: linear-gradient(145deg, #F1F7F1, #E4EFE5);
+
+    text-align: center;
+}
+
+
+/* ILUSTRAÇÃO DO CARTÃO */
+
+.stock-illustration {
+    margin-bottom: 12px;
+
+    color: var(--verde-principal);
+    font-size: 54px;
+}
+
+.stock-note strong {
+    font-size: 14px;
+}
+
+.stock-note p {
+    max-width: 190px;
+
+    color: var(--texto-secundario);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   BARRA DE PESQUISA DE PRODUTOS
+======================================== */
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 16px;
+}
+
+
+/* CAMPOS DE ENTRADA E SELEÇÃO */
+
+.search,
+.field,
+.select,
+.textarea {
+    width: 100%;
+    padding: 12px 13px;
+
+    background-color: var(--branco);
+    color: var(--texto-principal);
+
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+
+    font-size: 12px;
+    outline: none;
+}
+
+
+/* DESTAQUE DOS CAMPOS SELECIONADOS */
+
+.search:focus,
+.field:focus,
+.select:focus,
+.textarea:focus {
+    border-color: var(--verde-secundario);
+
+    box-shadow: 0 0 0 3px var(--verde-suave);
+}
+
+
+/* ORGANIZAÇÃO DO CAMPO DE PESQUISA */
+
+.search-wrap {
+    position: relative;
+
+    flex: 1;
+    width: 100%;
+}
+
+.search-wrap .search {
+    padding-left: 38px;
+}
+
+
+/* ÍCONE DA PESQUISA */
+
+.search-symbol {
+    position: absolute;
+    top: 11px;
+    left: 14px;
+
+    color: var(--texto-secundario);
+}
+
+
+/* ÁREA DE ROLAGEM DAS TABELAS */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+
+/* TABELA DE PRODUTOS E HISTÓRICO */
+
+.data-table {
+    min-width: 610px;
+}
+
+.data-table th {
+    padding: 14px 13px;
+}
+
+.data-table td {
+    padding: 14px 13px;
+
+    font-size: 12px;
+}
+
+
+/* IDENTIFICAÇÃO DOS PRODUTOS */
+
+.product-name {
+    font-weight: 700;
+}
+
+.product-id {
+    color: #829083;
+}
+
+
+/* ========================================
+   BOTÕES DE AÇÃO DOS PRODUTOS
+======================================== */
+
+.action {
+    width: 29px;
+    height: 29px;
+    margin-right: 5px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* BOTÃO DE EDIÇÃO */
+
+.action-edit {
+    background-color: var(--verde-suave);
+    color: var(--verde-principal);
+}
+
+
+/* BOTÃO DE EXCLUSÃO */
+
+.action-delete {
+    background-color: var(--vermelho_claro);
+    color: var(--vermelho);
+}
+
+
+/* ========================================
+   PAGINAÇÃO DAS TABELAS
+======================================== */
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 18px;
+}
+
+.page-number {
+    display: grid;
+    place-items: center;
+
+    width: 31px;
+    height: 31px;
+
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+
+/* PÁGINA ATUAL DA PAGINAÇÃO */
+
+.page-number.current {
+    background-color: var(--verde-principal);
+    border-color: var(--verde-principal);
+
+    color: var(--branco);
+}
+
+
+/* ========================================
+   ORGANIZAÇÃO DA PÁGINA DE MOVIMENTAÇÕES
+======================================== */
+
+.movement-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(220px, 0.8fr);
+    gap: 18px;
+}
+
+
+/* CARTÃO DO FORMULÁRIO DE MOVIMENTAÇÕES */
+
+.movement-panel {
+    padding: 24px;
+}
+
+
+/* BOTÕES DE ENTRADA E SAÍDA */
+
+.movement-switch {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 24px;
+}
+
+.movement-switch .btn {
+    min-width: 160px;
+}
+
+
+/* ORGANIZAÇÃO DOS CAMPOS DO FORMULÁRIO */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    gap: 14px;
+}
+
+
+/* GRUPOS DE CAMPOS */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    color: var(--texto-principal);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* CAMPO DE TEXTO */
+
+.textarea {
+    min-height: 92px;
+
+    resize: vertical;
+}
+
+
+/* CAMPO QUE OCUPA TODA A LINHA */
+
+.full {
+    grid-column: 1 / -1;
+}
+
+
+/* BOTÃO DE REGISTRO */
+
+.submit {
+    width: 100%;
+
+    margin-top: 3px;
+}
+
+
+/* ========================================
+   CARTÃO ILUSTRATIVO DAS MOVIMENTAÇÕES
+======================================== */
+
+.movement-art {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 330px;
+
+    background: linear-gradient(145deg, #F1F7F1, #E4EFE5);
+
+    text-align: center;
+}
+
+.arrows {
+    margin: 0 16px 20px 0;
+
+    color: var(--verde-principal);
+    font-size: 65px;
+    letter-spacing: -17px;
+}
+
+.movement-art strong {
+    font-size: 15px;
+}
+
+.movement-art p {
+    max-width: 200px;
+
+    color: var(--texto-secundario);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   FILTROS DO HISTÓRICO
+======================================== */
+
+.filters {
+    display: grid;
+    grid-template-columns: 165px 1fr auto;
+    gap: 10px;
+
+    margin-bottom: 17px;
+}
+
+
+/* BOTÃO DE FILTRAGEM */
+
+.filter-button {
+    min-width: 105px;
+}
+
+
+/* MENSAGENS AUXILIARES */
+
+.empty-hint {
+    margin-top: 13px;
+
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE PARA TABLETS E TELAS MENORES
+======================================== */
+
+@media (max-width: 1050px) {
+
+    /* REDUÇÃO DA BARRA LATERAL */
+
+    .sidebar {
+        width: 215px;
+    }
+
+    .main {
+        width: calc(100% - 215px);
+        padding: 25px;
+    }
+
+
+    /* INDICADORES EM DUAS COLUNAS */
+
+    .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
+    /* REORGANIZAÇÃO DOS CARTÕES */
+
+    .dashboard-bottom,
+    .movement-layout {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* REDUÇÃO DOS CARTÕES ILUSTRATIVOS */
+
+    .stock-note,
+    .movement-art {
+        min-height: 190px;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVIDADE PARA CELULARES
+======================================== */
+
+@media (max-width: 700px) {
+
+    /* ORGANIZAÇÃO GERAL */
+
+    .app {
+        display: block;
+    }
+
+
+    /* BARRA LATERAL */
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 14px;
+    }
+
+
+    /* IDENTIDADE VISUAL */
+
+    .brand {
+        padding: 0 5px 14px;
+    }
+
+    .brand-mark {
+        width: 35px;
+        height: 35px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+
+    /* OCULTAÇÃO DE ELEMENTOS SECUNDÁRIOS */
+
+    .nav-label,
+    .sidebar-footer {
+        display: none;
+    }
+
+
+    /* MENU HORIZONTAL */
+
+    .nav {
+        display: flex;
+        gap: 5px;
+
+        overflow-x: auto;
+        padding-bottom: 3px;
+    }
+
+    .nav a {
+        min-width: max-content;
+        min-height: 39px;
+        padding: 0 11px;
+
+        font-size: 11px;
+    }
+
+    .nav-icon {
+        font-size: 14px;
+    }
+
+
+    /* ÁREA PRINCIPAL */
+
+    .main {
+        width: 100%;
+        padding: 20px 15px 30px;
+    }
+
+
+    /* BARRA SUPERIOR */
+
+    .topbar {
+        margin-bottom: 17px;
+    }
+
+
+    /* TÍTULO DAS PÁGINAS */
+
+    .page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+
+        margin-bottom: 20px;
+    }
+
+    .page-heading .btn {
+        width: 100%;
+    }
+
+
+    /* INDICADORES */
+
+    .stats {
+        gap: 10px;
+    }
+
+    .stat {
+        padding: 14px;
+    }
+
+    .stat-value {
+        font-size: 24px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+
+    /* CARTÕES */
+
+    .panel {
+        padding: 15px;
+    }
+
+
+    /* FORMULÁRIOS E BOTÕES */
+
+    .toolbar,
+    .movement-switch {
+        flex-direction: column;
+    }
+
+    .movement-switch .btn {
+        width: 100%;
+    }
+
+
+    /* CAMPOS DO FORMULÁRIO */
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .full {
+        grid-column: auto;
+    }
+
+
+    /* FILTROS DO HISTÓRICO */
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-button {
+        width: 100%;
+    }
+
+}

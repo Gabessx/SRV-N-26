@@ -1,0 +1,160 @@
+<!-- © 2026 | Todos os direitos reservados — LVP (@Lauro-Pimentel) e Gabessx (@Gabessx). -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Produtos | StockFlow</title>
+</head>
+<body>
+
+    <div class="app">
+
+        <div class="sidebar">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+                <span class="brand-name">Stock<span>Flow</span></span>
+            </a>
+
+            <p class="nav-label">Menu principal</p>
+
+            <div class="nav">
+            <a href="index.html" class="">
+                <span class="nav-icon"><i class="fa-solid fa-house" aria-hidden="true"></i></span>
+                Dashboard
+            </a>
+            <a href="produtos.html" class="active">
+                <span class="nav-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+                Produtos
+            </a>
+            <a href="movimentacoes.html" class="">
+                <span class="nav-icon"><i class="fa-solid fa-arrow-right-arrow-left" aria-hidden="true"></i></span>
+                Movimentações
+            </a>
+            <a href="historico.html" class="">
+                <span class="nav-icon"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i></span>
+                Histórico
+            </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Sistema de gestão de estoque</p>
+                <p>Controle simples, organizado e eficiente.</p>
+            </div>
+
+        </div>
+
+        <div class="main">
+
+            <div class="topbar">
+                <div class="user">
+                    <span class="avatar">L</span>
+                    LVP
+                </div>
+            </div>
+
+            <div class="page-heading">
+                <div>
+                    <h1>Produtos</h1>
+                    <p class="subtitle">Gerencie o catálogo de produtos do seu estoque.</p>
+                </div>
+                <button type="button" class="btn btn-primary"><i class="fa-solid fa-plus" aria-hidden="true"></i> Novo produto</button>
+            </div>
+
+                        <div class="toolbar">
+
+                <div class="search-wrap">
+                    <i class="fa-solid fa-magnifying-glass search-symbol" aria-hidden="true"></i>
+                    <input type="search" class="search" placeholder="Buscar produto...">
+                </div>
+
+            </div>
+
+            <div class="panel">
+
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Produto</th>
+                                <th>Categoria</th>
+                                <th>Quantidade</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="product-id">001</td>
+                                <td class="product-name">Notebook</td>
+                                <td>Eletrônicos</td>
+                                <td>25</td>
+                                <td>
+                                    <button type="button" class="action action-edit" title="Editar"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+                                    <button type="button" class="action action-delete" title="Excluir"><i class="fa-solid fa-trash" aria-hidden="true"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="product-id">002</td>
+                                <td class="product-name">Mouse</td>
+                                <td>Periféricos</td>
+                                <td>50</td>
+                                <td>
+                                    <button type="button" class="action action-edit" title="Editar"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+                                    <button type="button" class="action action-delete" title="Excluir"><i class="fa-solid fa-trash" aria-hidden="true"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="product-id">003</td>
+                                <td class="product-name">Teclado</td>
+                                <td>Periféricos</td>
+                                <td>40</td>
+                                <td>
+                                    <button type="button" class="action action-edit" title="Editar"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+                                    <button type="button" class="action action-delete" title="Excluir"><i class="fa-solid fa-trash" aria-hidden="true"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="product-id">004</td>
+                                <td class="product-name">Monitor</td>
+                                <td>Eletrônicos</td>
+                                <td>18</td>
+                                <td>
+                                    <button type="button" class="action action-edit" title="Editar"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+                                    <button type="button" class="action action-delete" title="Excluir"><i class="fa-solid fa-trash" aria-hidden="true"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="product-id">005</td>
+                                <td class="product-name">Cadeira</td>
+                                <td>Móveis</td>
+                                <td>12</td>
+                                <td>
+                                    <button type="button" class="action action-edit" title="Editar"><i class="fa-solid fa-pen" aria-hidden="true"></i></button>
+                                    <button type="button" class="action action-delete" title="Excluir"><i class="fa-solid fa-trash" aria-hidden="true"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <span class="page-number"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></span>
+                    <span class="page-number current">1</span>
+                    <span class="page-number"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
