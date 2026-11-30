@@ -1,0 +1,150 @@
+<!-- © 2026 | Todos os direitos reservados — LVP (@Lauro-Pimentel) e Gabessx (@Gabessx). -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Produtos | StockFlow</title>
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <a href="index.html" class="brand">
+                <span class="brand-mark"><i class="fa-solid fa-cube"></i></span>
+                <span class="brand-name">Stock<span>Flow</span></span>
+            </a>
+
+            <p class="nav-label">Menu principal</p>
+
+            <div class="nav">
+                <a href="index.html">
+                    <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+                    Dashboard
+                </a>
+                <a href="produtos.html" class="active">
+                    <span class="nav-icon"><i class="fa-solid fa-box"></i></span>
+                    Produtos
+                </a>
+                <a href="movimentacoes.html">
+                    <span class="nav-icon"><i class="fa-solid fa-arrow-right-arrow-left"></i></span>
+                    Movimentações
+                </a>
+                <a href="historico.html">
+                    <span class="nav-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                    Histórico
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Sistema de gestão de estoque</p>
+                <p>Controle simples, organizado e eficiente.</p>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="topbar">
+                <div class="user">
+                    <span class="avatar">L</span>
+                    LVP
+                </div>
+            </div>
+
+            <div class="page-heading">
+                <div>
+                    <h1>Produtos</h1>
+                    <p class="subtitle">Gerencie o catálogo de produtos do seu estoque.</p>
+                </div>
+
+                <button type="button" class="btn btn-primary" id="novo-produto">
+                    <i class="fa-solid fa-plus"></i>
+                    Novo produto
+                </button>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-wrap">
+                    <i class="fa-solid fa-magnifying-glass search-symbol"></i>
+                    <input
+                        type="search"
+                        id="buscar-produto"
+                        class="search"
+                        placeholder="Buscar produto..."
+                    >
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Produto</th>
+                                <th>Categoria</th>
+                                <th>Quantidade</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-produtos">
+                            <tr>
+                                <td colspan="5">Carregando produtos...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <dialog id="modal-produto">
+        <form id="form-produto">
+            <h2 id="titulo-modal">Novo produto</h2>
+
+            <div class="form-group">
+                <label for="nome-produto">Nome do produto</label>
+                <input
+                    type="text"
+                    id="nome-produto"
+                    class="field"
+                    maxlength="100"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="categoria-produto">Categoria</label>
+                <input
+                    type="text"
+                    id="categoria-produto"
+                    class="field"
+                    maxlength="60"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="quantidade-produto">Quantidade inicial</label>
+                <input
+                    type="number"
+                    id="quantidade-produto"
+                    class="field"
+                    min="0"
+                    step="1"
+                    required
+                >
+            </div>
+
+            <div style="display:flex; gap:10px; margin-top:20px;">
+                <button type="submit" class="btn btn-primary">Salvar</button>
+                <button type="button" class="btn" id="cancelar-produto">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+     <script src="js/produtos.js" defer></script>
+
+</body>
+</html>

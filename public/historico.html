@@ -1,0 +1,112 @@
+<!-- © 2026 | Todos os direitos reservados — LVP (@Lauro-Pimentel) e Gabessx (@Gabessx). -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Histórico | StockFlow</title>
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <a href="index.html" class="brand">
+                <span class="brand-mark"><i class="fa-solid fa-cube"></i></span>
+                <span class="brand-name">Stock<span>Flow</span></span>
+            </a>
+
+            <p class="nav-label">Menu principal</p>
+
+            <div class="nav">
+                <a href="index.html">
+                    <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+                    Dashboard
+                </a>
+                <a href="produtos.html">
+                    <span class="nav-icon"><i class="fa-solid fa-box"></i></span>
+                    Produtos
+                </a>
+                <a href="movimentacoes.html">
+                    <span class="nav-icon"><i class="fa-solid fa-arrow-right-arrow-left"></i></span>
+                    Movimentações
+                </a>
+                <a href="historico.html" class="active">
+                    <span class="nav-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                    Histórico
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Sistema de gestão de estoque</p>
+                <p>Controle simples, organizado e eficiente.</p>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="topbar">
+                <div class="user">
+                    <span class="avatar">L</span>
+                    LVP
+                </div>
+            </div>
+
+            <div class="page-heading">
+                <div>
+                    <h1>Histórico</h1>
+                    <p class="subtitle">Consulte todas as movimentações realizadas.</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <select class="select" id="filtro-tipo">
+                    <option value="">Todos os tipos</option>
+                    <option value="entrada">Entrada</option>
+                    <option value="saida">Saída</option>
+                </select>
+
+                <input
+                    type="date"
+                    class="field"
+                    id="filtro-data"
+                    aria-label="Filtrar por data"
+                >
+
+                <button type="button" class="btn btn-primary filter-button" id="filtrar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Filtrar
+                </button>
+
+                <button type="button" class="btn" id="limpar-filtros">
+                    Limpar
+                </button>
+            </div>
+
+            <div class="panel">
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Tipo</th>
+                                <th>Produto</th>
+                                <th>Quantidade</th>
+                                <th>Motivo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-historico">
+                            <tr>
+                                <td colspan="5">Carregando histórico...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/historico.js" defer></script>
+
+</body>
+</html>
