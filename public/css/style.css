@@ -9,6 +9,7 @@
 :root {
     /* PALETA VERDE */
     --verde-principal: #28683F;
+    --verde-escuro: #214F32;
     --verde-secundario: #5F946D;
     --verde-claro: #A8C9AD;
     --verde-suave: #EAF2EB;
@@ -28,21 +29,11 @@
     --alerta: #E5B84B;
     --erro: #D95C5C;
 
-    /* VARIÁVEIS DE COMPATIBILIDADE */
-    --azul_escuro: #214F32;
-    --azul: #28683F;
-    --azul_claro: #EAF2EB;
-
-    --verde: #438653;
-    --verde_claro: #EAF2EB;
-
+    /* CORES COMPLEMENTARES */
     --laranja: #D99A37;
-    --laranja_claro: #FFF2DC;
+    --laranja-claro: #FFF2DC;
 
-    --vermelho: #D95C5C;
-    --vermelho_claro: #FBEAEA;
-
-    --texto: #26352A;
+    --vermelho-claro: #FBEAEA;
 }
 
 
@@ -416,23 +407,23 @@ h1 {
 }
 
 .icon-blue {
-    background-color: var(--azul_claro);
-    color: var(--azul);
+    background-color: var(--verde-suave);
+    color: var(--verde-principal);
 }
 
 .icon-green {
-    background-color: var(--verde_claro);
-    color: var(--verde);
+    background-color: var(--verde-suave);
+    color: var(--sucesso);
 }
 
 .icon-orange {
-    background-color: var(--laranja_claro);
+    background-color: var(--laranja-claro);
     color: var(--laranja);
 }
 
 .icon-red {
-    background-color: var(--vermelho_claro);
-    color: var(--vermelho);
+    background-color: var(--vermelho-claro);
+    color: var(--erro);
 }
 
 
@@ -590,7 +581,7 @@ h1 {
 /* MOVIMENTAÇÃO DE SAÍDA */
 
 .pill-exit {
-    background-color: var(--vermelho_claro);
+    background-color: var(--vermelho-claro);
     color: #C53C43;
 }
 
@@ -780,8 +771,8 @@ h1 {
 /* BOTÃO DE EXCLUSÃO */
 
 .action-delete {
-    background-color: var(--vermelho_claro);
-    color: var(--vermelho);
+    background-color: var(--vermelho-claro);
+    color: var(--erro);
 }
 
 
@@ -990,7 +981,7 @@ h1 {
 
 #modal-produto h2 {
     margin-bottom: 20px;
-    color: var(--texto);
+    color: var(--texto-principal);
 }
 
 #modal-produto .form-group {
